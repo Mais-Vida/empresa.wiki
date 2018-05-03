@@ -9,6 +9,8 @@
 * Tenha paixão pelo que faz;
 * Tenha metas de crescimento;
 * Avise caso veja algum desperdício(algo que realmente é desnecessário e gera custo);
+* Sempre pense em como cortar custos e gastos desnecessários (e até aqueles que parecem necessários);
+Quanto menos custos, mais lucros; quanto mais lucros, mais dinheiro para reinvestir nas pessoas;
 * Tenha uma visão de dono, mesmo que ainda não seja, nunca pense e aja apenas como um funcionário.
 * Trabalhe sob pressão;
 * Tire da empresa, o quanto antes, qualquer pessoa que não tenha algum desses valores ou não queira mudar;
