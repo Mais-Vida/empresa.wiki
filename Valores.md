@@ -1,5 +1,6 @@
 # Nossos valores não são negociáveis
 
+* Seja acima da média;
 * Não existe nada tão bom que não possa melhorar;
 * O muito bom não é excelente;
 * Seja verdadeiro, pois a mentira tem perna curta e faz com que a sua credibilidade acabe;
