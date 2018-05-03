@@ -9,6 +9,6 @@
 * Tenha paixão pelo que faz;
 * Tenha metas de crescimento;
 * Avise caso veja algum desperdício(algo que realmente é desnecessário e gera custo);
-* Tenha uma visão de dono, nunca de apenas um funcionário.
+* Tenha uma visão de dono, mesmo que ainda não seja, nunca de apenas um funcionário.
 * Trabalhe sob pressão;
 * Tire da empresa, o quanto antes, qualquer pessoa que não tenha algum desses valores ou não queira mudar;
